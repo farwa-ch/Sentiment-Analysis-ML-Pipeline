@@ -1,0 +1,9 @@
+text,label
+"I love this product",positive
+"This is amazing",positive
+"I hate this",negative
+"Worst experience ever",negative
+"Absolutely fantastic",positive
+"Not worth it",negative
+"This is okay",positive
+"Very bad quality",negative
